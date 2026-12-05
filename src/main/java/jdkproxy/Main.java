@@ -18,5 +18,9 @@ public class Main {
         System.out.println("----------------");
 
         proxyService.sendSms("01012345678", "Your order has been shipped.");
+
+        System.out.println("----- Direct Call -----");
+
+        realService.sendEmail("direct@example.com", "Calling the target directly");
     }
 }
